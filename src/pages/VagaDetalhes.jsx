@@ -1,7 +1,7 @@
 import {useParams} from 'react-router'
 import vagaList from '../data/vagas.js'
 
-function VagaDatelhe() {
+function VagaDetalhe() {
     const {id} = useParams();
 
     const vagasLoop = vagaList.filter(item => {
@@ -9,7 +9,7 @@ function VagaDatelhe() {
         return item.id === Number(id);
     });
 
-    if (vagasLoop.lenght === 0) {
+    if (vagasLoop.length === 0) {
         return (
             <div>
                 <h1>Vaga com o ID {id} não encontrada</h1>
@@ -31,4 +31,4 @@ function VagaDatelhe() {
 
     )
 }
-export default VagaDatelhe;
+export default VagaDetalhe;

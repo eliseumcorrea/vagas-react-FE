@@ -1,6 +1,6 @@
 import { Route, Routes } from 'react-router'
-import Home from './pages/Home.jsx'
 import './App.css'
+import Home from './pages/Home.jsx'
 import Login from './pages/Login.jsx'
 import Page404 from './pages/pages404.jsx'
 import VagaDetalhes from './pages/VagaDetalhes.jsx'

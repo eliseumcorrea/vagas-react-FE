@@ -25,22 +25,7 @@ function Vagas() {
                     ))
                 }
 
-                <div className="card">
-                    <div className="card__avatar card__avatar--grey">
-                        V
-                    </div>
-                    <div className="card__text">
-                        <p>Vercel</p>
-                        <h3 className="card__title">Full-stack Enginner </h3>
-                        <span className="card__badge">R$20k - R$30k</span>
-                        <span className="card__badge">Remoto</span>
-                    </div>
-                    <div className="card__actions">
-                        <span>2h</span>
-                        <a href="">candidatar-se</a>
-                    </div>
-                </div>
-
+               
             </main>
 
             <aside>

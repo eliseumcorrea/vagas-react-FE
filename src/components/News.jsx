@@ -2,9 +2,9 @@ import { useState } from "react";
 
 function News() {
 
-  const [email, setemail] = useState('');
-  const [error] = useState('');
-  const [success] = useState('');
+  const [email, setEmail] = useState('');
+  const [error, setError] = useState('');
+  const [success, setSuccess] = useState('');
 
   function handleOnClick(e) {
     e.preventDefault();
@@ -15,25 +15,25 @@ function News() {
       return;
     } else {
       setError("");
-      serSuccess('Obrigado por assinar nossa newsletter!');
+      setSuccess('Obrigado por assinar nossa newsletter!');
       setEmail("");
     }
 
   }
 
   return (
-    <form>
+    <form onSubmit={handleOnClick}>
       <input
         value={email}
-        onChange={(e) => setemail(e.target.value)}
+        onChange={(e) => setEmail(e.target.value)}
         className="form__input"
-        type="email"
         placeholder="seu@email.com"
       />
 
       <button
         className="btn"
-        type="submit">Assinar
+        type="submit">
+          Assinar
       </button>
 
       {error && <p style={{ color: 'red' }}>{error}</p>}
