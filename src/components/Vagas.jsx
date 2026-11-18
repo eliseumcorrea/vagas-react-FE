@@ -34,43 +34,63 @@ function Vagas() {
                     <a href="">limpar</a>
                 </div>
 
+             {/* <div className="conteudo__header">
+                    <h3>Filtros</h3>
+                    <button type="button"onClick={} >limpar</button>
+                </div>   
+             */}
+
+
                 <div className="conteudo__filter">
                     <p>Tipo de vaga</p>
 
-                    <label htmlFor="ck-efetivo">
-                        <input type="checkbox" name="ck-efetivo" id="ck-efetivo" /> Efetivo
+                    <label>
+                        <input type="checkbox"/> Efetivo
                     </label>
-                    <label htmlFor="ck-estagio">
-                        <input type="checkbox" name="ck-estagio" id="ck-estagio" /> Estágio
+                    <label>
+                        <input type="checkbox"/> Estágio
                     </label>
-                    <label htmlFor="ck-meio">
-                        <input type="checkbox" name="ck-meio" id="ck-meio" /> Meio período
+                    <label>
+                        <input type="checkbox"/> Meio período
                     </label>
+
                 </div>
                 <div className="conteudo__filter">
                     <p>Área</p>
 
-                    <label htmlFor="ck-engenharia">
-                        <input type="checkbox" name="ck-engenharia" id="ck-engenharia" /> Engenharia
+                    <label >
+                        <input type="checkbox"/> Engenharia
                     </label>
-                    <label htmlFor="ck-design">
-                        <input type="checkbox" name="ck-design" id="ck-design" /> Design
+                    <label>
+                        <input type="checkbox" /> Design
                     </label>
-                    <label htmlFor="ck-gestao">
-                        <input type="checkbox" name="ck-gestao" id="ck-gestao" /> Gestão
+                    <label>
+                        <input type="checkbox"/> Gestão
+                    </label>
+                    <label>
+                        <input type="checkbox"/> Saúde
+                    </label>
+                    <label>
+                        <input type="checkbox"/> Jornalismo
                     </label>
                 </div>
                 <div className="conteudo__filter">
                     <p>Localização</p>
 
-                    <label htmlFor="ck-sp">
-                        <input type="checkbox" name="ck-sp" id="ck-sp" /> São Paulo
+                    <label>
+                        <input type="checkbox" /> São Paulo
                     </label>
-                    <label htmlFor="ck-sc">
-                        <input type="checkbox" name="ck-sc" id="ck-sc" /> Santa Catarina
+                    <label>
+                        <input type="checkbox" /> Santa Catarina
                     </label>
-                    <label htmlFor="ck-rs">
-                        <input type="checkbox" name="ck-rs" id="ck-rs" /> Rio Grande do Sul
+                    <label>
+                        <input type="checkbox"/> Rio Grande do Sul
+                    </label>
+                    <label>
+                        <input type="checkbox"/> Paraná
+                    </label>
+                    <label>
+                        <input type="checkbox"/> Rio de Janeiro
                     </label>
                 </div>
             </aside>
