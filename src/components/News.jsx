@@ -10,7 +10,7 @@ function News() {
     e.preventDefault();
 
     if (!email.includes('@')) {
-      setError('Por favor, insira im email válido.');
+      setError('Por favor, insira um email válido.');
       setSuccess("");
       return;
     } else {
