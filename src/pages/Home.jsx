@@ -13,6 +13,8 @@ function Home() {
   return (
     <div>
       <Header />
+      
+
 
       <Hero
         title="As melhores vagas en startups de tecnologia"

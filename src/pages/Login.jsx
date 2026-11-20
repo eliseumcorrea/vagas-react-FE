@@ -2,6 +2,7 @@ import {useState} from 'react';
 import { useNavigate } from 'react-router';
 import logo from '../assets/logo.png';
 import auxiliar from '../assets/auxiliar.png';
+
 function Login() {
     const navigate = useNavigate();
     const [email, setEmail] = useState('');
