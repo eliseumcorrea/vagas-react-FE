@@ -14,6 +14,6 @@ Grupo: Ramon Lisboa e Eliseu
 - **Gerenciamento de Estados Controlados:** Uso do hook `useState` para capturar e gerenciar em tempo real os valores de `email`, `password` e `error`.
 - **Prevenção do Comportamento Padrão:** Uso de `e.preventDefault()` para interceptar o recarregamento indesejado da página no envio do formulário.
 - **Validação de Campos Obrigatórios:** Checagem preventiva com interrupção do envio (`return`) caso o usuário tente submeter o formulário com campos em branco.
-- **Autenticação Simulada (Mock Login):** Verificação lógica com operador `&&` para validar se as credenciais fornecidas conferem com os dados de acesso permitidos.
+- **Autenticação Simulada (Mock Login):** Verificação lógica com operador `||` para validar se as credenciais fornecidas conferem com os dados de acesso permitidos.
 - **Renderização Condicional:** Exibição dinâmica da mensagem de alerta na interface apenas quando houver um erro ativo (`{error && <p>...}`), sumindo quando a validação passa.
 - **Navegação Protegida com React Router:** Redirecionamento para a rota `/home` via `useNavigate` disparado exclusivamente após o sucesso de todas as validações.
