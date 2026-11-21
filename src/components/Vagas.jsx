@@ -1,18 +1,20 @@
+import {useState} from 'react';
 import vagasList from '../data/vagas.js';
 import VagasCard from './VagasCard.jsx';
-import {useState} from 'react';
 
     
     
     
     function Vagas() {
-        const[filtros, setFiltros] = useState([])
+        const[modelos, setModelos] = useState([])
+        const[areas, setAreas] = useState([])
+        const[locais, setLocais] = useState([])
 
-        const alternarFiltro = (nome) => {
-            if (filtros.includes(nome)) {
-                setFiltros(filtros.filter((item) => item !== nome))
+        const alternarFiltro = (nome, lista, setLista) => {
+            if (lista.includes(nome)) {
+                setLista(lista.filter((item) => item !== nome))
             } else {
-                setFiltros([...filtros, nome])
+                setLista([...lista, nome])
             }
             
         }
@@ -47,7 +49,11 @@ import {useState} from 'react';
                 
         <div className="conteudo__header">
                     <h3>Filtros</h3>
-                    <button type="button"onClick={() => setFiltros([])} >limpar</button>
+                    <button type="button"onClick={() =>{
+                        setModelos([])
+                         setAreas([])
+                         setLocais([])
+                         }} >limpar</button>
                 </div>   
             
 
@@ -57,24 +63,24 @@ import {useState} from 'react';
 
                     <label>
                         <input type="checkbox"
-                         checked={filtros.includes('Efetivo')}
-                         onChange={() => alternarFiltro('Efetivo')}
+                         checked={modelos.includes('Efetivo')}
+                         onChange={() => alternarFiltro('Efetivo', modelos, setModelos)}
                          /> Efetivo
                     </label>
                     <label>
                         <input type="checkbox"
-                         checked={filtros.includes('PJ')}
-                         onChange={() => alternarFiltro('PJ')}/> PJ
+                         checked={modelos.includes('PJ')}
+                         onChange={() => alternarFiltro('PJ', modelos, setModelos)}/> PJ
                     </label>
                     <label>
                         <input type="checkbox"
-                         checked={filtros.includes('Estágio')}
-                         onChange={() => alternarFiltro('Estágio')} /> Estágio
+                         checked={modelos.includes('Estágio')}
+                         onChange={() => alternarFiltro('Estágio', modelos, setModelos)} /> Estágio
                     </label>
                     <label>
                         <input type="checkbox"
-                         checked={filtros.includes('Meio-período')}
-                         onChange={() => alternarFiltro('Meio-período')} /> Meio período
+                         checked={modelos.includes('Meio-período')}
+                         onChange={() => alternarFiltro('Meio-período', modelos, setModelos)} /> Meio período
                     </label>
 
                 </div>
@@ -84,53 +90,53 @@ import {useState} from 'react';
 
                     <label >
                         <input type="checkbox"
-                        checked={filtros.includes('Enfermeiro')}
-                        onChange={() => alternarFiltro('Enfermeiro')}/> Enfermeiro
+                        checked={areas.includes('Enfermeiro')}
+                        onChange={() => alternarFiltro('Enfermeiro', areas, setAreas)}/> Enfermeiro
                     </label>
                     <label>
                         <input type="checkbox"
-                        checked={filtros.includes('Medicina')}
-                        onChange={()=> alternarFiltro('Medicina')} /> Medicina
+                        checked={areas.includes('Medicina')}
+                        onChange={()=> alternarFiltro('Medicina', areas, setAreas)}/> Medicina
                     </label>
                     <label>
                         <input type="checkbox"
-                        checked={filtros.includes('Psicologia')}
-                        onChange={() => alternarFiltro('Psicologia')}/> Psicologia
+                        checked={areas.includes('Psicologia')}
+                        onChange={() => alternarFiltro('Psicologia', areas, setAreas)}/> Psicologia
                     </label>
                     <label>
                         <input type="checkbox"
-                        checked={filtros.includes('Técnico em Enfermagem')}
-                        onChange={() => alternarFiltro('Técnico em Enfermagem')}/> Técnico em enfermagem
+                        checked={areas.includes('Técnico em Enfermagem')}
+                        onChange={() => alternarFiltro('Técnico em Enfermagem', areas, setAreas)}/> Técnico em enfermagem
                     </label>
                     <label>
                         <input type="checkbox"
-                        checked={filtros.includes('Fisioterapia')}
-                        onChange={()=> alternarFiltro('Fisioterapia')}/> Fisioterapia
+                        checked={areas.includes('Fisioterapia')}
+                        onChange={()=> alternarFiltro('Fisioterapia', areas, setAreas)}/> Fisioterapia
                     </label>
                     <label>
                         <input type="checkbox"
-                        checked={filtros.includes('Nutrição')}
-                        onChange={() => alternarFiltro('Nutrição')}/> Nutricão
+                        checked={areas.includes('Nutrição')}
+                        onChange={() => alternarFiltro('Nutrição', areas, setAreas)}/> Nutricão
                     </label>
                     <label>
                         <input type="checkbox"
-                        checked={filtros.includes('Biomedicina')}
-                        onChange={() => alternarFiltro('Biomedicina')}/> Biomedicina
+                        checked={areas.includes('Biomedicina')}
+                        onChange={() => alternarFiltro('Biomedicina', areas, setAreas)}/> Biomedicina
                     </label>
                     <label>
                         <input type="checkbox"
-                        checked={filtros.includes('Farmácia')}
-                        onChange={() => alternarFiltro('Farmácia')}/> Farmácia
+                        checked={areas.includes('Farmácia')}
+                        onChange={() => alternarFiltro('Farmácia', areas, setAreas)}/> Farmácia
                     </label>
                     <label>
                         <input type="checkbox"
-                        checked={filtros.includes('Fonodiologia')}
-                        onChange={() => alternarFiltro('Fonodiologia')}/> Fonodiologia
+                        checked={areas.includes('Fonodiologia')}
+                        onChange={() => alternarFiltro('Fonodiologia', areas, setAreas)}/> Fonodiologia
                     </label>
                     <label>
                         <input type="checkbox"
-                        checked={filtros.includes('Odontologia')}
-                        onChange={() => alternarFiltro('Odontologia')}/> Odontologia
+                        checked={areas.includes('Odontologia')}
+                        onChange={() => alternarFiltro('Odontologia', areas, setAreas)}/> Odontologia
                     </label>
                 </div>
 
@@ -140,28 +146,28 @@ import {useState} from 'react';
 
                     <label>
                         <input type="checkbox"
-                        checked={filtros.includes('São Paulo')}
-                        onChange={() => alternarFiltro('São Paulo')}/> São Paulo
+                        checked={locais.includes('São Paulo')}
+                        onChange={() => alternarFiltro('São Paulo', locais, setLocais)}/> São Paulo
                     </label>
                     <label>
                         <input type="checkbox"
-                        checked={filtros.includes('Santa Catarina')}
-                        onChange={() => alternarFiltro('Santa Catarina')}/> Santa Catarina
+                        checked={locais.includes('Santa Catarina')}
+                        onChange={() => alternarFiltro('Santa Catarina', locais, setLocais)}/> Santa Catarina
                     </label>
                     <label>
                         <input type="checkbox"
-                        checked={filtros.includes('Rio Grande do Sul')}
-                        onChange={() => alternarFiltro('Rio Grande do Sul')}/> Rio Grande do Sul
+                        checked={locais.includes('Rio Grande do Sul')}
+                        onChange={() => alternarFiltro('Rio Grande do Sul', locais, setLocais)}/> Rio Grande do Sul
                     </label>
                     <label>
                         <input type="checkbox"
-                        checked={filtros.includes('Paraná')}
-                        onChange={() => alternarFiltro('Paraná')}/> Paraná
+                        checked={locais.includes('Paraná')}
+                        onChange={() => alternarFiltro('Paraná', locais, setLocais)}/> Paraná
                     </label>
                     <label>
                         <input type="checkbox"
-                        checked={filtros.includes('Rio de Janeiro')}
-                        onChange={() => alternarFiltro('Rio de Janeiro')}/> Rio de Janeiro
+                        checked={locais.includes('Rio de Janeiro')}
+                        onChange={() => alternarFiltro('Rio de Janeiro', locais, setLocais)}/> Rio de Janeiro
                     </label>
                 </div>
             </aside>
