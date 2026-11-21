@@ -17,12 +17,12 @@ function Home() {
 
 
       <Hero
-        title="As melhores vagas en startups de tecnologia"
-        subtitle="Encontre oportunidades reais em empresas curadas. Sem cadastro, sem barreiras"
+        title="As melhores vagas na área da saúde"
+        subtitle="Encontre oportunidades reais em instituições selecionadas. Sem cadastro, sem barreiras."
       >
         <button id="bt" className="btn cta">Publicar Vaga - $299</button>
       </Hero>
-
+ 
       <div className="conteudo">
         <Vagas />
       </div>

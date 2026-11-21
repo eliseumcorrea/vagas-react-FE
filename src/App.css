@@ -63,7 +63,7 @@ body{
     gap: 12px;
 }
 
-.btn:hover, .btnEntrar:hover{
+.btn:hover, .btnEntrar:hover, .vagas__link:hover{
     background-color: #316079cc;
 }
 
@@ -83,7 +83,9 @@ body{
 }
 
 .hero p{
-    margin: 20px auto;
+    margin: 20px ;
+    font-size: 18px;
+    font-weight: bold;
 }
 
 .conteudo{
@@ -99,8 +101,11 @@ body{
 }
 
 .conteudo aside{
+    background-color: #e6f1f7;
+    border-radius: 8px;
     width: 300px;
     padding: 8px;
+    margin-bottom: auto;
 }
 
 .conteudo__header{
@@ -145,9 +150,10 @@ body{
     align-items: center;
     padding: 16px;
     margin-bottom: 16px;
-    background-color: #ffffff;
+    background-color: #e6f1f7;
     border: 1px solid #e5e5e3;
     border-radius: 8px;
+    
 }
 
 .card__avatar{
@@ -156,7 +162,7 @@ body{
     align-items: center;
     width: 42px;
     height: 42px;
-    background-color: #333333;
+    background-color: #316079;
     color: #ffffff;
     border-radius: 6px;
 }
@@ -172,10 +178,12 @@ body{
 }
 
 .card__badge{
-    padding: 4px 8px;
-    background-color: #dddddd;
+    padding: 4px 8px; 
+    background-color: #316079;
     border-radius: 4px;
-    color: #666666;
+    color: #fbfbfb;
+    display: inline-block;
+    margin-right: 8px; 
 }
 
 .card__title{
@@ -184,8 +192,18 @@ body{
 
 .card__actions{
     display: flex;
-    flex-direction: column;
+    flex-direction: column; 
     align-items: end;
+}
+
+.vagas__link{
+    text-decoration: none;
+    background-color: #316079;
+    color: #ffffff; 
+    font-size: 14px
+    font-weight: bold;
+    padding: 12px 20px;
+    border-radius: 8px;
 }
 
 
@@ -262,6 +280,17 @@ body{
     font-weight: 500;
     text-align: center;
     margin-bottom: 16px;
+}
+
+.vagas__link{
+    background-color: #316079;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
 }
 @media (max-width: 768px){
     aside{

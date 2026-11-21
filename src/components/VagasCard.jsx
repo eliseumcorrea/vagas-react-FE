@@ -19,12 +19,13 @@ function VagasCard({
                 <h3 className="card__title">{cargo}</h3>
                 <span className="card__badge">{salario}</span>
                 <span className="card__badge">{modelo}</span>
-                <span className="card__badge">{area}</span>
                 <span className="card__badge">{publicada}</span>
+                <span className="card__badge">{area}</span>
             </div>
             <div className="card__actions">
-                <span>2h</span>
-                <Link to={`/vaga/${id}`}>candidatar-se</Link>
+                <Link to={`/vaga/${id}`} className="vagas__link">
+                    candidatar-se
+                </Link>
             </div>
         </div>
     )

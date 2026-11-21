@@ -21,6 +21,7 @@ function Vagas() {
                             salario={vaga.salario}
                             modelo={vaga.modelo}
                             publicada={vaga.publicada}
+                            area={vaga.area}
                         />
                     ))
                 }
