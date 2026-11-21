@@ -91,39 +91,60 @@ body{
 .conteudo{
     display: flex;
     flex-direction: row-reverse;
-
     padding: 20px 40px;
+    gap: 24px;
 }
 
 .conteudo main{
     width: 100%;
-    padding: 8px;
+    padding: 0;
+}
+
+.conteudo__sidebar{
+    width: 300px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 20px;
+    align-self: flex-start;
 }
 
 .conteudo aside{
     background-color: #e6f1f7;
     border-radius: 8px;
-    width: 300px;
-    padding: 8px;
-    margin-bottom: auto;
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #e5e5e3;
 }
 
 .conteudo__header{
     display: flex;
     justify-content: space-between;
-    padding: 16px 0;
+    align-items: center;
+    background-color: #e6f1f7;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    min-height: 56px;
+}
+
+.conteudo__header h2,
+.conteudo__header h3{
+    margin: 0;
+    font-size: 20px;
 }
 
 .conteudo__filter{
     display: flex;
     flex-direction: column;
     padding: 20px 0;
+    
 }
 
 .conteudo__filter p{
     padding-bottom: 16px;
     font-size: 12px;
     font-weight: bold;
+    
 }
 
 .conteudo__filter label{
@@ -200,10 +221,10 @@ body{
     text-decoration: none;
     background-color: #316079;
     color: #ffffff; 
-    font-size: 14px
+    font-size: 14px;
     font-weight: bold;
-    padding: 12px 20px;
-    border-radius: 8px;
+    padding: 8px 16px;
+    border-radius: 6px;
 }
 
 
