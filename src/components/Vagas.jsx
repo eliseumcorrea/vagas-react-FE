@@ -1,8 +1,22 @@
 import vagasList from '../data/vagas.js';
 import VagasCard from './VagasCard.jsx';
+import {useState} from 'react';
 
-function Vagas() {
+    
+    
+    
+    function Vagas() {
+        const[filtros, setFiltros] = useState([])
 
+        const alternarFiltro = (nome) => {
+            if (filtros.includes(nome)) {
+                setFiltros(filtros.filter((item) => item !== nome))
+            } else {
+                setFiltros([...filtros, nome])
+            }
+            
+        }
+        
     return (
         <>
             <main>
@@ -30,72 +44,128 @@ function Vagas() {
             </main>
 
             <aside>
-                <div className="conteudo__header">
+                
+        <div className="conteudo__header">
                     <h3>Filtros</h3>
-                    <a href="">limpar</a>
-                </div>
-
-             {/* <div className="conteudo__header">
-                    <h3>Filtros</h3>
-                    <button type="button"onClick={} >limpar</button>
+                    <button type="button"onClick={() => setFiltros([])} >limpar</button>
                 </div>   
-             */}
+            
 
 
                 <div className="conteudo__filter">
                     <p>Tipo de vaga</p>
 
                     <label>
-                        <input type="checkbox"/> Efetivo
+                        <input type="checkbox"
+                         checked={filtros.includes('Efetivo')}
+                         onChange={() => alternarFiltro('Efetivo')}
+                         /> Efetivo
                     </label>
                     <label>
-                        <input type="checkbox"/> Estágio
+                        <input type="checkbox"
+                         checked={filtros.includes('PJ')}
+                         onChange={() => alternarFiltro('PJ')}/> PJ
                     </label>
                     <label>
-                        <input type="checkbox"/> Meio período
+                        <input type="checkbox"
+                         checked={filtros.includes('Estágio')}
+                         onChange={() => alternarFiltro('Estágio')} /> Estágio
+                    </label>
+                    <label>
+                        <input type="checkbox"
+                         checked={filtros.includes('Meio-período')}
+                         onChange={() => alternarFiltro('Meio-período')} /> Meio período
                     </label>
 
                 </div>
+
                 <div className="conteudo__filter">
                     <p>Área</p>
 
                     <label >
-                        <input type="checkbox"/> Engenharia
+                        <input type="checkbox"
+                        checked={filtros.includes('Enfermeiro')}
+                        onChange={() => alternarFiltro('Enfermeiro')}/> Enfermeiro
                     </label>
                     <label>
-                        <input type="checkbox" /> Design
+                        <input type="checkbox"
+                        checked={filtros.includes('Medicina')}
+                        onChange={()=> alternarFiltro('Medicina')} /> Medicina
                     </label>
                     <label>
-                        <input type="checkbox"/> Gestão
+                        <input type="checkbox"
+                        checked={filtros.includes('Psicologia')}
+                        onChange={() => alternarFiltro('Psicologia')}/> Psicologia
                     </label>
                     <label>
-                        <input type="checkbox"/> Saúde
+                        <input type="checkbox"
+                        checked={filtros.includes('Técnico em Enfermagem')}
+                        onChange={() => alternarFiltro('Técnico em Enfermagem')}/> Técnico em enfermagem
                     </label>
                     <label>
-                        <input type="checkbox"/> Jornalismo
+                        <input type="checkbox"
+                        checked={filtros.includes('Fisioterapia')}
+                        onChange={()=> alternarFiltro('Fisioterapia')}/> Fisioterapia
+                    </label>
+                    <label>
+                        <input type="checkbox"
+                        checked={filtros.includes('Nutrição')}
+                        onChange={() => alternarFiltro('Nutrição')}/> Nutricão
+                    </label>
+                    <label>
+                        <input type="checkbox"
+                        checked={filtros.includes('Biomedicina')}
+                        onChange={() => alternarFiltro('Biomedicina')}/> Biomedicina
+                    </label>
+                    <label>
+                        <input type="checkbox"
+                        checked={filtros.includes('Farmácia')}
+                        onChange={() => alternarFiltro('Farmácia')}/> Farmácia
+                    </label>
+                    <label>
+                        <input type="checkbox"
+                        checked={filtros.includes('Fonodiologia')}
+                        onChange={() => alternarFiltro('Fonodiologia')}/> Fonodiologia
+                    </label>
+                    <label>
+                        <input type="checkbox"
+                        checked={filtros.includes('Odontologia')}
+                        onChange={() => alternarFiltro('Odontologia')}/> Odontologia
                     </label>
                 </div>
+
+
                 <div className="conteudo__filter">
                     <p>Localização</p>
 
                     <label>
-                        <input type="checkbox" /> São Paulo
+                        <input type="checkbox"
+                        checked={filtros.includes('São Paulo')}
+                        onChange={() => alternarFiltro('São Paulo')}/> São Paulo
                     </label>
                     <label>
-                        <input type="checkbox" /> Santa Catarina
+                        <input type="checkbox"
+                        checked={filtros.includes('Santa Catarina')}
+                        onChange={() => alternarFiltro('Santa Catarina')}/> Santa Catarina
                     </label>
                     <label>
-                        <input type="checkbox"/> Rio Grande do Sul
+                        <input type="checkbox"
+                        checked={filtros.includes('Rio Grande do Sul')}
+                        onChange={() => alternarFiltro('Rio Grande do Sul')}/> Rio Grande do Sul
                     </label>
                     <label>
-                        <input type="checkbox"/> Paraná
+                        <input type="checkbox"
+                        checked={filtros.includes('Paraná')}
+                        onChange={() => alternarFiltro('Paraná')}/> Paraná
                     </label>
                     <label>
-                        <input type="checkbox"/> Rio de Janeiro
+                        <input type="checkbox"
+                        checked={filtros.includes('Rio de Janeiro')}
+                        onChange={() => alternarFiltro('Rio de Janeiro')}/> Rio de Janeiro
                     </label>
                 </div>
             </aside>
         </>
     )
-}
+    }
 export default Vagas;
