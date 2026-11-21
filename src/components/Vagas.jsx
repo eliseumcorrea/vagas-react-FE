@@ -1,8 +1,22 @@
 import vagasList from '../data/vagas.js';
 import VagasCard from './VagasCard.jsx';
+import {useState} from 'react';
 
-function Vagas() {
+    
+    
+    
+    function Vagas() {
+        const[filtros, setFiltros] = useState([])
 
+        const alternarFiltro = (nome) => {
+            if (filtros.includes(nome)) {
+                setFiltros(filtros.filter((item) => item !== nome))
+            } else {
+                setFiltros([...filtros, nome])
+            }
+            
+        }
+        
     return (
         <>
             <main className="main__home">
@@ -91,5 +105,5 @@ function Vagas() {
         </div>
         </>
     )
-}
+    }
 export default Vagas;
