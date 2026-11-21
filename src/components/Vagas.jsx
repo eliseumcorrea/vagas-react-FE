@@ -16,7 +16,9 @@ import VagasCard from './VagasCard.jsx';
             } else {
                 setLista([...lista, nome])
             }
-            
+        
+        
+
         }
         
     return (
@@ -28,7 +30,11 @@ import VagasCard from './VagasCard.jsx';
                 </div>
 
                 {
-                    vagasList.map((vaga) => (
+                    vagasList
+                    .filter((vaga) => (modelos.length === 0 || modelos.includes(vaga.modelo)))
+                    .filter((vaga) => (areas.length === 0 || areas.includes(vaga.area)))
+                    .filter((vaga) => (locais.length === 0 || locais.includes(vaga.local)))
+                    .map((vaga) => (
                         <VagasCard
                             id={vaga.id}
                             key={vaga.id}
