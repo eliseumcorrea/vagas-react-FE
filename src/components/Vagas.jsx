@@ -45,7 +45,13 @@ import {useState} from 'react';
             <div className="conteudo__sidebar">
                 <div className="conteudo__header">
                     <h3>Filtros</h3>
-                    <a href="">limpar</a>
+                    <button 
+                        type="button" 
+                        className="btn-limpar"
+                        onClick={() => setFiltros([])}
+                    >
+                        limpar
+                    </button>
                 </div>
 
                 <aside>
