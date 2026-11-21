@@ -1,19 +1,48 @@
-# OpenBoard
+# MedConnect
 Grupo: Ramon Lisboa e Eliseu
 
 ## Melhorias de design
-- **Layout com Flexbox e Centralização:** Criação de um container com altura total da tela (`100vh`) e centralização perfeita do formulário tanto na horizontal quanto na vertical.
-- **Card de Login Moderno:** Estilização do formulário com fundo branco, cantos arredondados (`border-radius`) e sombra suave esfumaçada (`box-shadow`) para sensação de elevação.
-- **Empilhamento e Espaçamento dos Campos:** Organização dos inputs em coluna vertical (`flex-direction: column`) com espaçamentos bem definidos para uma leitura limpa.
-- **Identidade Visual e Ilustração:** Inclusão da logo da aplicação dentro do formulário e adição de uma ilustração lateral com efeito `mix-blend-mode: multiply` para mesclar o fundo perfeitamente com a cor da página.
-- **Correção de Camadas (Layers):** Ajuste de sobreposição com `pointer-events: none` na arte lateral, garantindo clique e foco total em toda a extensão dos inputs.
-- **Estilização e Feedback do Botão:** Botão centralizado na coluna (`align-self: center`), texto em caixa alta (`uppercase`), cores alinhadas à paleta da marca e cursor interativo (`cursor: pointer`).
-- **Responsividade Mobile:** Uso de Media Query (`@media (max-width: 768px)`) para ocultar a ilustração lateral em telas menores, mantendo o formulário focado e centralizado em dispositivos móveis.
-- **Feedback Visual de Erro:** Estilização dedicada para a mensagem de erro com cor de alerta, tipografia proporcional e bom espaçamento.
+
+### Login
+- **Formulário centralizado na tela:** O container da página ocupa 100% da altura da tela e usa Flexbox para colocar o card exatamente no meio.
+- **Card de login:** Formulário com fundo branco, bordas arredondadas e sombra para dar sensação de profundidade.
+- **Campos empilhados:** Inputs organizados em coluna com espaçamento entre eles.
+- **Logo e ilustração lateral:** Logo adicionada dentro do card e ilustração posicionada na lateral da tela, com fundo transparente.
+- **Correção de cliques:** A ilustração estava bloqueando os inputs. Corrigido com `pointer-events: none` na imagem e `z-index` no formulário.
+- **Botão estilizado:** Botão centralizado, letras maiúsculas, cor da paleta do projeto e cursor de mão ao passar o mouse.
+- **Mobile:** Em telas pequenas a ilustração some automaticamente para não atrapalhar o formulário.
+- **Mensagem de erro:** Estilo de alerta com cor e tamanho adequados para avisar o usuário.
+
+### Header
+- **Logo no header:** Logo importada direto no `Header.jsx` e redimensionada para caber na barra de navegação.
+- **Logo e nome juntos:** Logo e "MedConnect" agrupados em uma div com Flexbox para ficarem lado a lado na esquerda.
+- **Espaço entre botões:** Botões "Entrar" e "Publicar Vaga" com espaçamento usando `gap`.
+
+### Footer
+- **Texto centralizado:** Texto do rodapé centralizado com `justify-content: center`.
+
+### Cards de Vaga
+- **Espaço entre etiquetas:** Adicionado `margin-right` entre as badges de cada card para não ficarem grudadas.
+- **Link "candidatar-se" como botão:** O link virou um botão visualmente, com cor de fundo, padding e sem sublinhado.
+
 ## Melhorias de funcionalidade
 - **Gerenciamento de Estados Controlados:** Uso do hook `useState` para capturar e gerenciar em tempo real os valores de `email`, `password` e `error`.
 - **Prevenção do Comportamento Padrão:** Uso de `e.preventDefault()` para interceptar o recarregamento indesejado da página no envio do formulário.
 - **Validação de Campos Obrigatórios:** Checagem preventiva com interrupção do envio (`return`) caso o usuário tente submeter o formulário com campos em branco.
-- **Autenticação Simulada (Mock Login):** Verificação lógica com operador `||` para validar se as credenciais fornecidas conferem com os dados de acesso permitidos.
 - **Renderização Condicional:** Exibição dinâmica da mensagem de alerta na interface apenas quando houver um erro ativo (`{error && <p>...}`), sumindo quando a validação passa.
 - **Navegação Protegida com React Router:** Redirecionamento para a rota `/home` via `useNavigate` disparado exclusivamente após o sucesso de todas as validações.
+
+### Login
+- **Campos obrigatórios:** Se o usuário clicar em "Acessar" sem preencher, aparece um aviso e o envio é bloqueado.
+- **Validação de credenciais:** Usa `||` para checar se o e-mail ou a senha estão errados e exibe a mensagem de erro.
+- **Mensagem de erro dinâmica:** A mensagem só aparece quando há erro e some quando o usuário corrige.
+- **Redirecionamento:** Após login válido, o usuário é levado para `/home` usando `useNavigate`.
+
+### Header
+- **Logo automática em todas as páginas:** Como a logo está no componente `Header`, qualquer página que usar `<Header />` já vai exibir a logo sem precisar importar nada.
+
+### Cards de Vaga
+- **Campo `area` corrigido:** A prop `area` não estava sendo passada para o card, causando um badge vazio. Corrigido no `Vagas.jsx`.
+
+### Dados
+- **15 vagas da área da saúde:** O arquivo `vagas.js` foi refeito com vagas reais de Enfermagem, Fisioterapia, Medicina, Farmácia, Nutrição, Psicologia, Biomedicina, Fonoaudiologia e Odontologia.
