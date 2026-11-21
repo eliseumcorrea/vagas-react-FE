@@ -42,7 +42,7 @@ import {useState} from 'react';
 
                
             </main>
-
+             <div className="conteudo__sidebar">
             <aside>
                 
         <div className="conteudo__header">
@@ -165,6 +165,7 @@ import {useState} from 'react';
                     </label>
                 </div>
             </aside>
+            </div>
         </>
     )
     }
