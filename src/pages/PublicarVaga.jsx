@@ -106,10 +106,8 @@ function PublicarVaga() {
                         onChange={(e) => setModelo(e.target.value)}
                     >
                         <option value="">Selecione o modelo</option>
-                        <option value="Efetivo">Efetivo</option>
                         <option value="PJ">PJ</option>
                         <option value="CLT">CLT</option>
-                        <option value="Meio período">Meio período</option>
                     </select>
 
                     <label htmlFor="area">Área</label>
@@ -120,7 +118,6 @@ function PublicarVaga() {
                         onChange={(e) => setArea(e.target.value)}
                     >
                         <option value="">Selecione a área</option>
-                        <option value="Enfermeiro(a)">Enfermeiro(a)</option>
                         <option value="Enfermagem">Enfermagem</option>
                         <option value="Medicina">Medicina</option>
                         <option value="Psicologia">Psicologia</option>

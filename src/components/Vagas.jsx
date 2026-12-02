@@ -88,12 +88,6 @@ import VagasCard from './VagasCard.jsx';
                     
                     <label>
                         <input type="checkbox" 
-                         checked={modelos.includes('Meio período')}
-                         onChange={() => alternarFiltro('Meio período', modelos, setModelos)}
-                         /> Meio período
-                    </label>
-                    <label>
-                        <input type="checkbox" 
                          checked={modelos.includes('CLT')}
                          onChange={() => alternarFiltro('CLT', modelos, setModelos)}
                          /> CLT
