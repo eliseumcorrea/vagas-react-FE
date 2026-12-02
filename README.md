@@ -49,6 +49,7 @@ Grupo: Ramon Lisboa e Eliseu
 - **Campo `area` corrigido:** A prop `area` não estava sendo passada para o card, causando um badge vazio. Corrigido no `Vagas.jsx`.
 
 ### Dados
+<<<<<<< HEAD
 - **15 vagas da área da saúde:** O arquivo `vagas.js` foi refeito com vagas reais de Enfermagem, Fisioterapia, Medicina, Farmácia, Nutrição, Psicologia, Biomedicina, Fonoaudiologia e Odontologia, incluindo os campos `local` e `descricao`.
 
 ### Filtros e Listagem (`Vagas.jsx` e `Depoimentos.jsx`)
@@ -60,3 +61,9 @@ Grupo: Ramon Lisboa e Eliseu
 - **Validação completa:** Todos os campos do formulário (incluindo `local` e `descricao`) são validados antes do envio, com campo numérico (`min="0"`) para salário.
 - **Persistência no navegador (`localStorage`):** A função `salvar()` salva as novas vagas no `localStorage`, permitindo que elas apareçam na Home, nos filtros e na página de detalhes mesmo após recarregar a página.
 - **Confirmação de candidatura:** O botão "Candidatar-se" na página de detalhes exibe uma mensagem de confirmação na tela.
+=======
+- **15 vagas da área da saúde:** O arquivo `vagas.js` foi refeito com vagas reais de Enfermagem, Fisioterapia, Medicina, Farmácia, Nutrição, Psicologia, Biomedicina, Fonoaudiologia e Odontologia.
+
+### Filtro
+- **Montagem do filtro Funcional:** O filtro que antes recarregava a página agora armazena o objeto ao qual é clicado em uma lista useState com tempo real, onde, caso ela esteja presente na lista(foi clicada na opção) será mostrada com exclusividade e, caso a lista esteja vazia, todas estarão a mostra(sem filtro).
+>>>>>>> 2583d926e3df6ea6ce8db9b82687822eaf15728b
