@@ -186,6 +186,7 @@ body{
     background-color: #316079;
     color: #ffffff;
     border-radius: 6px;
+    font-weight: bold;
 }
 
 .card__avatar--grey{
