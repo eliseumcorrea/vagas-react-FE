@@ -78,16 +78,6 @@ import VagasCard from './VagasCard.jsx';
                          checked={modelos.includes('PJ')}
                          onChange={() => alternarFiltro('PJ', modelos, setModelos)}/> PJ
                     </label>
-                    <label>
-                        <input type="checkbox"
-                         checked={modelos.includes('Estágio')}
-                         onChange={() => alternarFiltro('Estágio', modelos, setModelos)} /> Estágio
-                    </label>
-                    <label>
-                        <input type="checkbox"
-                         checked={modelos.includes('Meio-período')}
-                         onChange={() => alternarFiltro('Meio-período', modelos, setModelos)} /> Meio período
-                    </label>
 
                 </div>
 
@@ -96,8 +86,8 @@ import VagasCard from './VagasCard.jsx';
 
                     <label >
                         <input type="checkbox"
-                        checked={areas.includes('Enfermeiro')}
-                        onChange={() => alternarFiltro('Enfermeiro', areas, setAreas)}/> Enfermeiro
+                        checked={areas.includes('Enfermeiro(a)')}
+                        onChange={() => alternarFiltro('Enfermeiro(a)', areas, setAreas)}/> Enfermeiro(a)
                     </label>
                     <label>
                         <input type="checkbox"
@@ -108,11 +98,6 @@ import VagasCard from './VagasCard.jsx';
                         <input type="checkbox"
                         checked={areas.includes('Psicologia')}
                         onChange={() => alternarFiltro('Psicologia', areas, setAreas)}/> Psicologia
-                    </label>
-                    <label>
-                        <input type="checkbox"
-                        checked={areas.includes('Técnico em Enfermagem')}
-                        onChange={() => alternarFiltro('Técnico em Enfermagem', areas, setAreas)}/> Técnico em enfermagem
                     </label>
                     <label>
                         <input type="checkbox"

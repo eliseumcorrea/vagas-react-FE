@@ -2,7 +2,7 @@ const vagasList = [
     {
         id: 1,
         empresa: "Hospital Santa Clara",
-        cargo: "Enfermeiro de UTI Adulto",
+        cargo: "Enfermeiro(a) de UTI Adulto",
         salario: "R$ 5.200,00",
         modelo: "CLT",
         area: "Enfermagem",
