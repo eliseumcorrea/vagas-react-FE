@@ -5,7 +5,7 @@ function Header() {
     const navigate = useNavigate();
     return(
     <header className="header">
-    <div className="header-brand">
+    <div className="header-brand" onClick={() => navigate('/home')} style={{ cursor: 'pointer' }}>
         <img src={logoS} alt="Logo da empresa" className="logo" />
         <h1>MedConnect</h1>
     </div>

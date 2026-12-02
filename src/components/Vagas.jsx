@@ -83,12 +83,20 @@ import VagasCard from './VagasCard.jsx';
 
                 <div className="conteudo__filter">
                     <p>Tipo de vaga</p>
+                    
 
+                    
                     <label>
                         <input type="checkbox" 
-                         checked={modelos.includes('Efetivo')}
-                         onChange={() => alternarFiltro('Efetivo', modelos, setModelos)}
-                         /> Efetivo
+                         checked={modelos.includes('Meio período')}
+                         onChange={() => alternarFiltro('Meio período', modelos, setModelos)}
+                         /> Meio período
+                    </label>
+                    <label>
+                        <input type="checkbox" 
+                         checked={modelos.includes('CLT')}
+                         onChange={() => alternarFiltro('CLT', modelos, setModelos)}
+                         /> CLT
                     </label>
                     <label>
                         <input type="checkbox" className="checkbox"
@@ -103,8 +111,8 @@ import VagasCard from './VagasCard.jsx';
 
                     <label >
                         <input type="checkbox"
-                        checked={areas.includes('Enfermeiro(a)')}
-                        onChange={() => alternarFiltro('Enfermeiro(a)', areas, setAreas)}/> Enfermeiro(a)
+                        checked={areas.includes('Enfermagem')}
+                        onChange={() => alternarFiltro('Enfermagem', areas, setAreas)}/> Enfermagem
                     </label>
                     <label>
                         <input type="checkbox"
@@ -124,7 +132,7 @@ import VagasCard from './VagasCard.jsx';
                     <label>
                         <input type="checkbox"
                         checked={areas.includes('Nutrição')}
-                        onChange={() => alternarFiltro('Nutrição', areas, setAreas)}/> Nutricão
+                        onChange={() => alternarFiltro('Nutrição', areas, setAreas)}/> Nutrição
                     </label>
                     <label>
                         <input type="checkbox"
@@ -138,8 +146,8 @@ import VagasCard from './VagasCard.jsx';
                     </label>
                     <label>
                         <input type="checkbox"
-                        checked={areas.includes('Fonodiologia')}
-                        onChange={() => alternarFiltro('Fonodiologia', areas, setAreas)}/> Fonodiologia
+                        checked={areas.includes('Fonoaudiologia')}
+                        onChange={() => alternarFiltro('Fonoaudiologia', areas, setAreas)}/> Fonoaudiologia
                     </label>
                     <label>
                         <input type="checkbox"
