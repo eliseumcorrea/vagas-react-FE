@@ -5,7 +5,9 @@ const vagasList = [
         cargo: "Enfermeiro(a) de UTI Adulto",
         salario: "R$ 5.200,00",
         modelo: "CLT",
-        area: "Enfermagem",
+        area: "Enfermeiro(a)",
+        local: "São Paulo",
+        descricao: "Atuar na assistência direta a pacientes críticos em UTI Adulto, realizando monitorização, administração de medicamentos e suporte à equipe multiprofissional.",
         publicada: "2h",
     },
     {
@@ -15,6 +17,8 @@ const vagasList = [
         salario: "R$ 4.500,00",
         modelo: "PJ",
         area: "Fisioterapia",
+        local: "Rio de Janeiro",
+        descricao: "Realizar avaliação e reabilitação de pacientes com lesões musculoesqueléticas e pós-operatório ortopédico em ambiente ambulatorial.",
         publicada: "3h",
     },
     {
@@ -24,6 +28,8 @@ const vagasList = [
         salario: "R$ 15.000,00",
         modelo: "PJ",
         area: "Medicina",
+        local: "Santa Catarina",
+        descricao: "Atendimento médico em pronto-socorro adulto e pediátrico, triagem de urgências e estabilização de pacientes em plantões de 12h.",
         publicada: "5h",
     },
     {
@@ -33,6 +39,8 @@ const vagasList = [
         salario: "R$ 3.200,00",
         modelo: "CLT",
         area: "Enfermagem",
+        local: "Paraná",
+        descricao: "Prestar cuidados de enfermagem pediátrica, preparo e administração de medicações, aferição de sinais vitais e apoio aos familiares.",
         publicada: "6h",
     },
     {
@@ -42,6 +50,8 @@ const vagasList = [
         salario: "R$ 4.800,00",
         modelo: "Efetivo",
         area: "Fisioterapia",
+        local: "Rio Grande do Sul",
+        descricao: "Conduzir sessões de fisioterapia respiratória e reabilitação cardiopulmonar em pacientes internados e ambulatoriais.",
         publicada: "8h",
     },
     {
@@ -51,6 +61,8 @@ const vagasList = [
         salario: "R$ 18.000,00",
         modelo: "PJ",
         area: "Medicina",
+        local: "São Paulo",
+        descricao: "Realizar consultas cardiológicas, interpretação de exames (ECG, ecocardiograma) e acompanhamento clínico de pacientes.",
         publicada: "10h",
     },
     {
@@ -60,6 +72,8 @@ const vagasList = [
         salario: "R$ 4.600,00",
         modelo: "CLT",
         area: "Farmácia",
+        local: "Paraná",
+        descricao: "Supervisionar análises bioquímicas e hematológicas, controle de qualidade laboratorial e liberação de laudos técnicos.",
         publicada: "12h",
     },
     {
@@ -69,6 +83,8 @@ const vagasList = [
         salario: "R$ 3.900,00",
         modelo: "Meio período",
         area: "Nutrição",
+        local: "Santa Catarina",
+        descricao: "Elaborar planos alimentares individualizados, avaliação nutricional de pacientes internados e acompanhamento de dietas hospitalares.",
         publicada: "14h",
     },
     {
@@ -78,6 +94,8 @@ const vagasList = [
         salario: "R$ 4.200,00",
         modelo: "CLT",
         area: "Psicologia",
+        local: "Rio de Janeiro",
+        descricao: "Oferecer suporte psicológico a pacientes internados e familiares, atuando em conjunto com a equipe médica multidisciplinar.",
         publicada: "16h",
     },
     {
@@ -87,6 +105,8 @@ const vagasList = [
         salario: "R$ 5.800,00",
         modelo: "Efetivo",
         area: "Enfermagem",
+        local: "Rio Grande do Sul",
+        descricao: "Acompanhar gestantes no pré-parto, parto e puerpério, garantindo assistência humanizada e segura à mãe e ao recém-nascido.",
         publicada: "18h",
     },
     {
@@ -96,6 +116,8 @@ const vagasList = [
         salario: "R$ 5.000,00",
         modelo: "PJ",
         area: "Fisioterapia",
+        local: "São Paulo",
+        descricao: "Desenvolver programas de reabilitação neurofuncional para pacientes com sequelas de AVC, lesão medular e doenças neuromusculares.",
         publicada: "1d",
     },
     {
@@ -105,6 +127,8 @@ const vagasList = [
         salario: "R$ 14.000,00",
         modelo: "PJ",
         area: "Medicina",
+        local: "Rio de Janeiro",
+        descricao: "Realizar atendimento clínico ambulatorial, solicitação de exames, diagnóstico e encaminhamento para especialidades quando necessário.",
         publicada: "1d",
     },
     {
@@ -114,6 +138,8 @@ const vagasList = [
         salario: "R$ 4.100,00",
         modelo: "CLT",
         area: "Biomedicina",
+        local: "Santa Catarina",
+        descricao: "Executar análises clínicas em microbiologia, imunologia e urinálise, garantindo precisão e agilidade nos resultados.",
         publicada: "2d",
     },
     {
@@ -123,6 +149,8 @@ const vagasList = [
         salario: "R$ 4.300,00",
         modelo: "Meio período",
         area: "Fonoaudiologia",
+        local: "Paraná",
+        descricao: "Avaliar e tratar alterações de linguagem, fala, deglutição e audição em crianças e recém-nascidos em ambiente hospitalar.",
         publicada: "2d",
     },
     {
@@ -132,6 +160,8 @@ const vagasList = [
         salario: "R$ 9.500,00",
         modelo: "PJ",
         area: "Odontologia",
+        local: "Rio Grande do Sul",
+        descricao: "Realizar cirurgias bucomaxilofaciais de pequeno e médio porte, extrações complexas e atendimento a traumas faciais.",
         publicada: "3d",
     }
 ];

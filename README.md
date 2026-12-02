@@ -25,6 +25,10 @@ Grupo: Ramon Lisboa e Eliseu
 - **Espaço entre etiquetas:** Adicionado `margin-right` entre as badges de cada card para não ficarem grudadas.
 - **Link "candidatar-se" como botão:** O link virou um botão visualmente, com cor de fundo, padding e sem sublinhado.
 
+### Detalhes da Vaga e Publicar Vaga
+- **Página de Detalhes (`/vaga/:id`):** Layout em card centralizado com avatar da empresa, badges de informações, bloco destacado para a descrição da vaga, botão "Voltar para vagas" e botão "Candidatar-se" estilizado.
+- **Página Publicar Vaga (`/publicar-vaga`):** Formulário estilizado seguindo a paleta e os componentes do sistema, com campos organizados em coluna e mensagens visuais de erro e sucesso.
+
 ## Melhorias de funcionalidade
 - **Gerenciamento de Estados Controlados:** Uso do hook `useState` para capturar e gerenciar em tempo real os valores de `email`, `password` e `error`.
 - **Prevenção do Comportamento Padrão:** Uso de `e.preventDefault()` para interceptar o recarregamento indesejado da página no envio do formulário.
@@ -45,4 +49,14 @@ Grupo: Ramon Lisboa e Eliseu
 - **Campo `area` corrigido:** A prop `area` não estava sendo passada para o card, causando um badge vazio. Corrigido no `Vagas.jsx`.
 
 ### Dados
-- **15 vagas da área da saúde:** O arquivo `vagas.js` foi refeito com vagas reais de Enfermagem, Fisioterapia, Medicina, Farmácia, Nutrição, Psicologia, Biomedicina, Fonoaudiologia e Odontologia.
+- **15 vagas da área da saúde:** O arquivo `vagas.js` foi refeito com vagas reais de Enfermagem, Fisioterapia, Medicina, Farmácia, Nutrição, Psicologia, Biomedicina, Fonoaudiologia e Odontologia, incluindo os campos `local` e `descricao`.
+
+### Filtros e Listagem (`Vagas.jsx` e `Depoimentos.jsx`)
+- **Contador dinâmico:** O contador `"X vagas"` acompanha em tempo real a quantidade de vagas após a aplicação dos filtros.
+- **Empty State:** Exibe a mensagem `"Nenhuma vaga encontrada"` quando nenhuma vaga corresponde aos filtros selecionados.
+- **Depoimentos dinâmicos:** Os depoimentos passaram a ser renderizados com `.map()` e `key={item.id}` a partir de um array de objetos.
+
+### Publicar Vaga e Detalhes (`PublicarVaga.jsx` e `VagaDetalhes.jsx`)
+- **Validação completa:** Todos os campos do formulário (incluindo `local` e `descricao`) são validados antes do envio, com campo numérico (`min="0"`) para salário.
+- **Persistência no navegador (`localStorage`):** A função `salvar()` salva as novas vagas no `localStorage`, permitindo que elas apareçam na Home, nos filtros e na página de detalhes mesmo após recarregar a página.
+- **Confirmação de candidatura:** O botão "Candidatar-se" na página de detalhes exibe uma mensagem de confirmação na tela.

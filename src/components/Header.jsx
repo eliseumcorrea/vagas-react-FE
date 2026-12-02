@@ -1,6 +1,8 @@
+import { useNavigate } from 'react-router'
 import logoS from '../assets/logoS.png'
 
 function Header() {
+    const navigate = useNavigate();
     return(
     <header className="header">
     <div className="header-brand">
@@ -10,7 +12,7 @@ function Header() {
 
     <div className="header-buttons">
         <button className="btnEntrar">Entrar</button>
-        <button className="btn">Publicar Vaga - $299</button>
+        <button className="btn" onClick={() => navigate('/publicar-vaga')}>Publicar</button>
     </div>
 </header>
     )

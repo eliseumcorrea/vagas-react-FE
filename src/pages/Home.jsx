@@ -20,7 +20,6 @@ function Home() {
         title="As melhores vagas na área da saúde"
         subtitle="Encontre oportunidades reais em instituições selecionadas. Sem cadastro, sem barreiras."
       >
-        <button id="bt" className="btn cta">Publicar Vaga - $299</button>
       </Hero>
  
       <div className="conteudo">
@@ -28,20 +27,13 @@ function Home() {
       </div>
 
       <Hero
-        title="Vagas novas, toda quinta-feira"
-        subtitle="Um resumo curto das melhores vagas direto no seu inbox"
+        title="Vagas novas todos os dias"
+        subtitle="cadastre-se para receber notificações no seu e-mail."
       >
         <News />
       </Hero>
 
-      <Hero
-        title="Quem já usa o OpenBoard"
-        subtitle="Depoimentos de recrutadores e candidatos que já fecharam vaga por aqui."
-      >
-
-        <Depoimentos />
-      </Hero>
-
+      
       <Footer />
 
     </div >

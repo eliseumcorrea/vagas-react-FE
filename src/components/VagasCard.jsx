@@ -7,6 +7,7 @@ function VagasCard({
     salario,
     modelo,
     area,
+    local,
     publicada,
 }) {
     return (
@@ -21,6 +22,7 @@ function VagasCard({
                 <span className="card__badge">{modelo}</span>
                 <span className="card__badge">{publicada}</span>
                 <span className="card__badge">{area}</span>
+                <span className="card__badge">{local}</span>
             </div>
             <div className="card__actions">
                 <Link to={`/vaga/${id}`} className="vagas__link">

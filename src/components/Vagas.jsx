@@ -20,17 +20,25 @@ import VagasCard from './VagasCard.jsx';
         
 
         }
+
+        const vagasSalvas = JSON.parse(localStorage.getItem('vagas')) || [];
+        const todasAsVagas = [...vagasSalvas, ...vagasList];
+        const totalFiltradas = todasAsVagas
+            .filter((vaga) => (modelos.length === 0 || modelos.includes(vaga.modelo)))
+            .filter((vaga) => (areas.length === 0 || areas.includes(vaga.area)))
+            .filter((vaga) => (locais.length === 0 || locais.includes(vaga.local)))
+            .length;
         
     return (
         <>
             <main>
                 <div className="conteudo__header">
                     <h2>Últimas vagas</h2>
-                    <span>7 vagas - atualizado agora</span>
+                    <span>{totalFiltradas} {totalFiltradas === 1 ? 'vaga' : 'vagas'} - atualizado agora</span>
                 </div>
 
                 {
-                    vagasList
+                    todasAsVagas
                     .filter((vaga) => (modelos.length === 0 || modelos.includes(vaga.modelo)))
                     .filter((vaga) => (areas.length === 0 || areas.includes(vaga.area)))
                     .filter((vaga) => (locais.length === 0 || locais.includes(vaga.local)))
@@ -44,8 +52,17 @@ import VagasCard from './VagasCard.jsx';
                             modelo={vaga.modelo}
                             publicada={vaga.publicada}
                             area={vaga.area}
+                            local={vaga.local}
                         />
                     ))
+                }
+
+                {
+                    todasAsVagas
+                    .filter((vaga) => (modelos.length === 0 || modelos.includes(vaga.modelo)))
+                    .filter((vaga) => (areas.length === 0 || areas.includes(vaga.area)))
+                    .filter((vaga) => (locais.length === 0 || locais.includes(vaga.local)))
+                    .length === 0 && <p className="mensagem-erro">Nenhuma vaga encontrada</p>
                 }
 
                
@@ -55,11 +72,11 @@ import VagasCard from './VagasCard.jsx';
                 
         <div className="conteudo__header">
                     <h3>Filtros</h3>
-                    <button type="button"onClick={() =>{
+                    <button type="button" className="btn" onClick={() =>{
                         setModelos([])
                          setAreas([])
                          setLocais([])
-                         }} >limpar</button>
+                }} >limpar</button>
                 </div>   
             
 
@@ -68,13 +85,13 @@ import VagasCard from './VagasCard.jsx';
                     <p>Tipo de vaga</p>
 
                     <label>
-                        <input type="checkbox"
+                        <input type="checkbox" 
                          checked={modelos.includes('Efetivo')}
                          onChange={() => alternarFiltro('Efetivo', modelos, setModelos)}
                          /> Efetivo
                     </label>
                     <label>
-                        <input type="checkbox"
+                        <input type="checkbox" className="checkbox"
                          checked={modelos.includes('PJ')}
                          onChange={() => alternarFiltro('PJ', modelos, setModelos)}/> PJ
                     </label>
